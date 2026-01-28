@@ -11,6 +11,20 @@ Rigging is a **Servo embedding library** - a fork of servoshell's core embedding
 | Pluggable networking (Connector trait) | Hardcoded to TCP or UDS |
 | Shared by Harbor and Compass | Specific to one application |
 
+## Current Status (January 2026)
+
+**Phase 1: ✅ COMPLETE**
+- All 9 Servo patches apply cleanly to current Servo main (commit c0583492d60)
+- ServoBuilder::with_connector() API implemented
+- Patched Servo compiles successfully
+- See [PATCHES_STATUS.md](https://github.com/marctjones/rigging/blob/main/PATCHES_STATUS.md)
+
+**Phase 2: 🚧 IN PROGRESS**
+- Servoshell embedding code imported
+- Imports updated to use libservo::
+- Connector injection foundation laid
+- Next: ComposedConnector integration
+
 ## Quick Links
 
 - [[Architecture]] - How Rigging works
